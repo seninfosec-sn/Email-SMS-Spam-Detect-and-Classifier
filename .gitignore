@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.env
+venv/
+.venv/
+
+# Modèle entraîné (lourd - regénéré via train.py)
+models/
+
+# Dataset (téléchargé automatiquement)
+data/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
